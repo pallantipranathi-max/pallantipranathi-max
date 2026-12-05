@@ -7,7 +7,6 @@ Backend & AI Engineer based in Hyderabad, focused on building **deterministic-fi
 ### Core Stack
 * **Backend & Validation:** Python 3.12, FastAPI, Pydantic v2, SQLite / PostgreSQL, `uv`
 * **AI, Retrieval & Agents:** Structured Outputs, Tool Calling, ChromaDB RAG, Hybrid Search, MCP, `eval.py`
-* **Geospatial & Data:** GeoPandas, Shapely, scikit-learn (`DBSCAN`), Pandas
 * **Testing & DevOps:** `pytest`, `ruff`, Docker, GitHub Actions CI, Render / Railway
 
 ---
